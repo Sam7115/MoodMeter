@@ -9,7 +9,11 @@ Inspired by the charm of vintage Indian cinema, MoodMeter combines a traditional
 ## 🎞️ Application Preview
 
 <!-- Add your application screenshot here -->
-![MoodMeter Application](assets/homepage.png)
+### Homepage
+![MoodMeter Homepage](assets/Homepage.png)
+
+### Sentiment Prediction
+![MoodMeter Prediction](assets/Prediction.png)
 
 ## ✨ Features
 
